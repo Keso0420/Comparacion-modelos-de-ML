@@ -1,0 +1,11 @@
+figura,pag_pdf,variable,unidad,lambda_min_curva_nm,desv_calibracion_px,tesis_total,tesis_alta,tesis_umbral_alto,tesis_baja,tesis_umbral_bajo,tesis_min,tesis_max,repo_cuantificables,repo_p25,repo_p75,repo_alta_estricta,repo_baja_estricta,n_menor_LOQ,repro_alta_con_umbral_tesis,repro_baja_con_umbral_tesis,repro_baja_mas_LOQ,umbrales_son_percentiles_repo,conteo_tesis_reproducido,baja_incluye_LOQ,signo_tesis_600_750,signo_repo_600_750,signo_coincide,dif_px_tesis,px_linea_azul,px_linea_roja
+Figura E.3,91,benzotriazole,ng/L,0.9,0.4,86,22,2613.5,22,1131.5,482.0,6950.0,86,1131.5,2613.5,22,22,0,22,22,22,True,True,False,alto<bajo,alto>bajo,False,-31.9,6283,6587
+Figura E.4,91,24-d,ng/L,0.9,0.9,86,3,697.0,79,216.8,38.0,1154.0,10,216.75,697.0,3,3,76,3,3,79,True,True,True,alto>bajo,alto>bajo,True,178.5,5863,7132
+Figura E.5,92,6ppd-quinone,ng/L,0.9,,86,15,63.0,39,42.0,12.1,96.0,61,42.0,63.0,15,14,25,15,14,39,True,True,True,alto>bajo,alto<bajo,False,10.9,5957,6756
+Figura E.6,92,acesulfame,ng/L,0.9,,86,22,43545.2,22,12203.8,5859.0,152831.0,86,12203.75,43545.25,22,22,0,22,22,22,True,True,False,alto>bajo,alto>bajo,True,10.9,5957,6756
+Figura E.7,93,po4,mg/L,0.9,,526,147,3.0,28,1.0,0.0,5.8,526,1.8,3.07,123,110,0,147,28,28,True,True,False,alto>bajo,alto>bajo,True,20.9,5452,6299
+Figura E.8,93,turbidity,NTU,0.9,,508,191,150.0,24,50.0,15.8,327.5,508,103.38,165.62,122,102,0,191,24,24,False,True,False,alto<bajo,alto>bajo,False,-75.4,5910,6028
+Figura E.9,94,hydrochlorthiazide,ng/L,0.9,0.4,86,22,695.2,22,297.8,154.0,1254.0,86,297.75,695.25,22,22,0,22,22,22,True,True,False,alto<bajo,alto>bajo,False,-31.9,6283,6587
+Figura E.10,94,diclofenac,ng/L,0.9,,86,22,1996.0,22,814.2,284.0,6641.0,86,814.25,1996.0,22,22,0,22,22,22,True,True,False,coinciden,alto>bajo,False,0.0,0,6579
+Figura E.11,95,diuron,ng/L,0.9,0.9,86,20,806.0,28,169.0,15.8,23158.0,78,169.0,806.0,20,20,8,20,20,28,True,True,True,alto<bajo,alto<bajo,True,-119.4,6544,6275
+Figura E.12,95,mecoprop,ng/L,0.9,0.9,86,19,319.5,29,75.0,18.1,16704.0,75,75.0,319.5,19,18,11,19,18,29,True,True,True,alto>bajo,alto>bajo,True,117.3,5859,6884

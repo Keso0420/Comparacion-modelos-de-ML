@@ -1,0 +1,4 @@
+contaminante,tipo,objetivo,features,modelo,esquema_cv,metrica,media,de,p_valor,n,n_pos,n_neg,n_folds,n_folds_validos,q_valor_BH
+diuron,organico,mediana,spectral_only,xgboost,LOGO,auc_pooled,0.9395380434782608,,0.2288557213930348,78,39,39,4,,0.351418264129589
+hydrochlorthiazide,organico,mediana,spectral_only,xgboost,LOGO,auc_pooled,0.9143480632842336,,0.0049751243781094,86,43,43,4,,0.0335820895522388
+tss,convencional,mediana,spectral_only,xgboost,GroupKFold5,auc_pooled,0.9078947368421052,,0.0196078431372549,39,20,19,5,,0.0484794074739086

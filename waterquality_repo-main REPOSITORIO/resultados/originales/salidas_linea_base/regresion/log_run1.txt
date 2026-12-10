@@ -1,0 +1,83 @@
+Cargando datos...
+
+--- Entrenando Modelo para mg/L ---
+  Epoch 50/200 completada.
+  Epoch 100/200 completada.
+  Epoch 150/200 completada.
+  Epoch 200/200 completada.
+Entrenamiento de modelo mg/L finalizado.
+
+--- Entrenando Modelo para ng/L ---
+  Epoch 50/500 completada.
+  Epoch 100/500 completada.
+  Epoch 150/500 completada.
+  Epoch 200/500 completada.
+  Epoch 250/500 completada.
+  Epoch 300/500 completada.
+  Epoch 350/500 completada.
+  Epoch 400/500 completada.
+  Epoch 450/500 completada.
+  Epoch 500/500 completada.
+Entrenamiento de modelo ng/L finalizado.
+
+--- Métricas de Regresión ---
+lab_turbidity_ntu: R²=0.512, MSE=1154.514, RMSE=33.978, MAE=22.306
+lab_tss_mg_l: R²=0.152, MSE=1306.004, RMSE=36.139, MAE=15.165
+lab_doc_mg_l: R²=0.438, MSE=1996.453, RMSE=44.682, MAE=27.724
+lab_toc_mg_l: R²=0.258, MSE=162.804, RMSE=12.759, MAE=5.646
+lab_nsol_mg_l: R²=0.477, MSE=87.441, RMSE=9.351, MAE=6.801
+lab_ntot_mg_l: R²=-0.058, MSE=99.232, RMSE=9.962, MAE=3.741
+lab_nh4_mg_l: R²=0.476, MSE=50.629, RMSE=7.115, MAE=5.669
+lab_po4_mg_l: R²=0.213, MSE=0.738, RMSE=0.859, MAE=0.610
+lab_so4_mg_l: R²=0.506, MSE=34.310, RMSE=5.857, MAE=3.863
+lab_acesulfame_ng_l: R²=-0.067, MSE=163859532.014, RMSE=12800.763, MAE=3702.273
+lab_caffeine_ng_l: R²=-0.070, MSE=3140939294.280, RMSE=56044.083, MAE=14069.767
+lab_cyclamate_ng_l: R²=-0.197, MSE=569566257.970, RMSE=23865.587, MAE=7098.836
+lab_candesartan_ng_l: R²=-0.065, MSE=22925.259, RMSE=151.411, MAE=50.692
+lab_citalopram_ng_l: R²=-0.115, MSE=264.994, RMSE=16.279, MAE=4.351
+lab_diclofenac_ng_l: R²=0.120, MSE=149287.509, RMSE=386.377, MAE=121.185
+lab_hydrochlorthiazide_ng_l: R²=0.172, MSE=22975.191, RMSE=151.576, MAE=48.444
+lab_triclosan_ng_l: R²=-0.024, MSE=536.398, RMSE=23.160, MAE=4.160
+lab_13-diphenylguanidine_ng_l: R²=-0.086, MSE=253855.105, RMSE=503.840, MAE=154.689
+lab_6ppd-quinone_ng_l: R²=-0.077, MSE=293.028, RMSE=17.118, MAE=5.674
+lab_hmmm_ng_l: R²=-0.176, MSE=59885.708, RMSE=244.716, MAE=78.061
+lab_24-d_ng_l: R²=0.000, MSE=0.001, RMSE=0.036, MAE=0.024
+lab_carbendazim_ng_l: R²=0.011, MSE=32.466, RMSE=5.698, MAE=0.692
+lab_diuron_ng_l: R²=0.774, MSE=1955052.362, RMSE=1398.232, MAE=224.145
+lab_mcpa_ng_l: R²=0.000, MSE=0.042, RMSE=0.205, MAE=0.140
+lab_mecoprop_ng_l: R²=-0.023, MSE=8069.543, RMSE=89.831, MAE=17.631
+lab_oit_ng_l: R²=0.364, MSE=6767.389, RMSE=82.264, MAE=11.073
+lab_4-&5-methylbenzotriazole_ng_l: R²=-0.599, MSE=311123.596, RMSE=557.785, MAE=167.719
+lab_benzotriazole_ng_l: R²=-0.116, MSE=459133.254, RMSE=677.594, MAE=226.921
+lab_deet_ng_l: R²=0.333, MSE=48539.878, RMSE=220.318, MAE=61.120
+
+--- Métricas de Clasificación ---
+lab_turbidity_ntu: Accuracy=0.602, F1=0.608, AUC=0.703
+lab_tss_mg_l: Accuracy=0.653, F1=0.790, AUC=nan
+lab_doc_mg_l: Accuracy=0.551, F1=0.552, AUC=0.664
+lab_toc_mg_l: Accuracy=0.602, F1=0.752, AUC=nan
+lab_nsol_mg_l: Accuracy=0.551, F1=0.541, AUC=0.664
+lab_ntot_mg_l: Accuracy=0.592, F1=0.744, AUC=nan
+lab_nh4_mg_l: Accuracy=0.520, F1=0.526, AUC=0.641
+lab_po4_mg_l: Accuracy=0.520, F1=0.509, AUC=0.640
+lab_so4_mg_l: Accuracy=0.592, F1=0.593, AUC=0.692
+lab_acesulfame_ng_l: Accuracy=1.000, F1=1.000, AUC=nan
+lab_caffeine_ng_l: Accuracy=1.000, F1=1.000, AUC=nan
+lab_cyclamate_ng_l: Accuracy=1.000, F1=1.000, AUC=nan
+lab_candesartan_ng_l: Accuracy=1.000, F1=1.000, AUC=nan
+lab_citalopram_ng_l: Accuracy=0.857, F1=0.923, AUC=nan
+lab_diclofenac_ng_l: Accuracy=1.000, F1=1.000, AUC=nan
+lab_hydrochlorthiazide_ng_l: Accuracy=1.000, F1=1.000, AUC=nan
+lab_triclosan_ng_l: Accuracy=0.980, F1=0.990, AUC=nan
+lab_13-diphenylguanidine_ng_l: Accuracy=1.000, F1=1.000, AUC=nan
+lab_6ppd-quinone_ng_l: Accuracy=0.980, F1=0.990, AUC=nan
+lab_hmmm_ng_l: Accuracy=1.000, F1=1.000, AUC=nan
+lab_24-d_ng_l: Accuracy=0.245, F1=0.393, AUC=nan
+lab_carbendazim_ng_l: Accuracy=0.418, F1=0.590, AUC=nan
+lab_diuron_ng_l: Accuracy=1.000, F1=1.000, AUC=nan
+lab_mcpa_ng_l: Accuracy=0.531, F1=0.693, AUC=nan
+lab_mecoprop_ng_l: Accuracy=1.000, F1=1.000, AUC=nan
+lab_oit_ng_l: Accuracy=0.857, F1=0.923, AUC=nan
+lab_4-&5-methylbenzotriazole_ng_l: Accuracy=1.000, F1=1.000, AUC=nan
+lab_benzotriazole_ng_l: Accuracy=1.000, F1=1.000, AUC=nan
+lab_deet_ng_l: Accuracy=1.000, F1=1.000, AUC=nan

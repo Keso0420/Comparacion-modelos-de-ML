@@ -1,0 +1,13 @@
+tipo,contaminante,features,modelo,media,n
+organico,diuron,spectral_only,svr,0.8943552892393524,78
+convencional,tss,combined,xgboost,0.8400563392558063,39
+convencional,turbidity,combined,svr,0.794403158686757,450
+organico,oit,combined,ridge,0.7424214097170512,54
+organico,mecoprop,raw_only,xgboost,0.713131395726071,75
+organico,deet,spectral_only,xgboost,0.6964833739898838,86
+organico,citalopram,spectral_only,xgboost,0.6320710544750542,64
+organico,13-diphenylguanidine,combined,xgboost,0.6294745171464377,86
+organico,hmmm,spectral_only,xgboost,0.6000141614700822,85
+organico,diclofenac,combined,xgboost,0.5890749758611973,86
+organico,caffeine,combined,xgboost,0.5708972535630013,86
+convencional,nh4,spectral_only,xgboost,0.5600552988706524,468

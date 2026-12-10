@@ -1,0 +1,39 @@
+
+--- Análisis laboratory_measurements.csv ---
+
+                   total_no_vacios  ceros_o_LOQ  faltantes  total_registros
+lab_turbidity_ntu              508            0         21              529
+lab_tss_mg_l                    47            0        482              529
+lab_doc_mg_l                   526            0          3              529
+lab_toc_mg_l                    45            0        484              529
+lab_nsol_mg_l                  526            0          3              529
+lab_ntot_mg_l                   45            0        484              529
+lab_nh4_mg_l                   526            1          3              529
+lab_po4_mg_l                   526            1          3              529
+lab_so4_mg_l                   526            0          3              529
+
+--- Análisis laboratory_measurements_organic_chemicals.csv ---
+
+                                   total_no_vacios  ...  total_registros
+lab_acesulfame_ng_l                             86  ...               86
+lab_caffeine_ng_l                               86  ...               86
+lab_cyclamate_ng_l                              86  ...               86
+lab_candesartan_ng_l                            86  ...               86
+lab_citalopram_ng_l                             86  ...               86
+lab_diclofenac_ng_l                             86  ...               86
+lab_hydrochlorthiazide_ng_l                     86  ...               86
+lab_triclosan_ng_l                              86  ...               86
+lab_13-diphenylguanidine_ng_l                   86  ...               86
+lab_6ppd-quinone_ng_l                           86  ...               86
+lab_hmmm_ng_l                                   86  ...               86
+lab_24-d_ng_l                                   86  ...               86
+lab_carbendazim_ng_l                            86  ...               86
+lab_diuron_ng_l                                 86  ...               86
+lab_mcpa_ng_l                                   86  ...               86
+lab_mecoprop_ng_l                               86  ...               86
+lab_oit_ng_l                                    86  ...               86
+lab_4-&5-methylbenzotriazole_ng_l               86  ...               86
+lab_benzotriazole_ng_l                          86  ...               86
+lab_deet_ng_l                                   86  ...               86
+
+[20 rows x 4 columns]

@@ -1,0 +1,79 @@
+Device: cuda
+Samples: 487 Bands: 200 Contaminantes: 29
+Epoch 1/120 - loss: 1.18262
+Epoch 10/120 - loss: 0.91984
+Epoch 20/120 - loss: 0.88236
+Epoch 30/120 - loss: 0.80980
+Epoch 40/120 - loss: 0.76012
+Epoch 50/120 - loss: 0.71278
+Epoch 60/120 - loss: 0.67253
+Epoch 70/120 - loss: 0.61198
+Epoch 80/120 - loss: 0.57271
+Epoch 90/120 - loss: 0.54478
+Epoch 100/120 - loss: 0.51875
+Epoch 110/120 - loss: 0.48480
+Epoch 120/120 - loss: 0.50603
+
+--- DETECCIÓN (presencia) por contaminante ---
+lab_turbidity_ntu: F1=1.000, AUC=1.000, CM=[[1, 0], [0, 97]]
+lab_tss_mg_l: F1=0.286, AUC=0.897, CM=[[92, 0], [5, 1]]
+lab_doc_mg_l: F1=1.000, AUC=nan, CM=[[98]]
+lab_toc_mg_l: F1=0.250, AUC=0.898, CM=[[91, 0], [6, 1]]
+lab_nsol_mg_l: F1=1.000, AUC=nan, CM=[[98]]
+lab_ntot_mg_l: F1=0.250, AUC=0.900, CM=[[91, 0], [6, 1]]
+lab_nh4_mg_l: F1=1.000, AUC=nan, CM=[[98]]
+lab_po4_mg_l: F1=1.000, AUC=nan, CM=[[98]]
+lab_so4_mg_l: F1=1.000, AUC=nan, CM=[[98]]
+lab_acesulfame_ng_l: F1=0.800, AUC=0.975, CM=[[83, 2], [3, 10]]
+lab_caffeine_ng_l: F1=0.846, AUC=0.976, CM=[[83, 2], [2, 11]]
+lab_cyclamate_ng_l: F1=0.846, AUC=0.975, CM=[[83, 2], [2, 11]]
+lab_candesartan_ng_l: F1=0.846, AUC=0.967, CM=[[83, 2], [2, 11]]
+lab_citalopram_ng_l: F1=0.933, AUC=0.967, CM=[[90, 0], [1, 7]]
+lab_diclofenac_ng_l: F1=0.846, AUC=0.976, CM=[[83, 2], [2, 11]]
+lab_hydrochlorthiazide_ng_l: F1=0.846, AUC=0.973, CM=[[83, 2], [2, 11]]
+lab_triclosan_ng_l: F1=0.333, AUC=0.937, CM=[[93, 2], [2, 1]]
+lab_13-diphenylguanidine_ng_l: F1=0.846, AUC=0.976, CM=[[83, 2], [2, 11]]
+lab_6ppd-quinone_ng_l: F1=0.857, AUC=0.963, CM=[[86, 2], [1, 9]]
+lab_hmmm_ng_l: F1=0.880, AUC=0.972, CM=[[84, 1], [2, 11]]
+lab_24-d_ng_l: F1=0.000, AUC=nan, CM=[[98]]
+lab_carbendazim_ng_l: F1=0.000, AUC=1.000, CM=[[97, 0], [1, 0]]
+lab_diuron_ng_l: F1=0.833, AUC=0.971, CM=[[84, 2], [2, 10]]
+lab_mcpa_ng_l: F1=0.000, AUC=nan, CM=[[97, 1], [0, 0]]
+lab_mecoprop_ng_l: F1=0.880, AUC=0.957, CM=[[84, 1], [2, 11]]
+lab_oit_ng_l: F1=0.667, AUC=0.972, CM=[[90, 0], [4, 4]]
+lab_4-&5-methylbenzotriazole_ng_l: F1=0.880, AUC=0.967, CM=[[84, 1], [2, 11]]
+lab_benzotriazole_ng_l: F1=0.833, AUC=0.967, CM=[[84, 1], [3, 10]]
+lab_deet_ng_l: F1=0.846, AUC=0.971, CM=[[83, 2], [2, 11]]
+
+--- CLASIFICACIÓN (baja/alta) por contaminante (solo sobre muestras detectadas en test) ---
+lab_turbidity_ntu: F1=0.580, AUC=0.655, N_pos_test=97, CM=[[26, 19], [23, 29]]
+lab_tss_mg_l: F1=1.000, AUC=1.000, N_pos_test=6, CM=[[5, 0], [0, 1]]
+lab_doc_mg_l: F1=0.559, AUC=0.688, N_pos_test=98, CM=[[31, 11], [30, 26]]
+lab_toc_mg_l: F1=0.800, AUC=0.900, N_pos_test=7, CM=[[4, 1], [0, 2]]
+lab_nsol_mg_l: F1=0.699, AUC=0.604, N_pos_test=98, CM=[[18, 24], [13, 43]]
+lab_ntot_mg_l: F1=0.333, AUC=0.300, N_pos_test=7, CM=[[2, 3], [1, 1]]
+lab_nh4_mg_l: F1=0.683, AUC=0.608, N_pos_test=98, CM=[[19, 26], [12, 41]]
+lab_po4_mg_l: F1=0.702, AUC=0.611, N_pos_test=98, CM=[[24, 25], [9, 40]]
+lab_so4_mg_l: F1=0.661, AUC=0.670, N_pos_test=98, CM=[[21, 32], [7, 38]]
+lab_acesulfame_ng_l: F1=0.250, AUC=0.700, N_pos_test=13, CM=[[6, 2], [4, 1]]
+lab_caffeine_ng_l: F1=0.364, AUC=0.667, N_pos_test=13, CM=[[4, 2], [5, 2]]
+lab_cyclamate_ng_l: F1=0.000, AUC=0.405, N_pos_test=13, CM=[[4, 3], [6, 0]]
+lab_candesartan_ng_l: F1=0.500, AUC=0.722, N_pos_test=13, CM=[[7, 2], [2, 2]]
+lab_citalopram_ng_l: F1=0.667, AUC=0.857, N_pos_test=8, CM=[[6, 1], [0, 1]]
+lab_diclofenac_ng_l: F1=0.400, AUC=0.611, N_pos_test=13, CM=[[5, 4], [2, 2]]
+lab_hydrochlorthiazide_ng_l: F1=0.444, AUC=0.775, N_pos_test=13, CM=[[6, 2], [3, 2]]
+lab_triclosan_ng_l: F1=0.000, AUC=nan, N_pos_test=3, CM=[[2, 1], [0, 0]]
+lab_13-diphenylguanidine_ng_l: F1=0.727, AUC=0.917, N_pos_test=13, CM=[[6, 3], [0, 4]]
+lab_6ppd-quinone_ng_l: F1=0.400, AUC=0.524, N_pos_test=10, CM=[[6, 1], [2, 1]]
+lab_hmmm_ng_l: F1=0.286, AUC=0.524, N_pos_test=13, CM=[[7, 0], [5, 1]]
+lab_24-d_ng_l: SIN POSITIVOS EN TEST (N_pos_test=0) — no es posible evaluar level.
+lab_carbendazim_ng_l: F1=0.000, AUC=nan, N_pos_test=1, CM=[[0, 0], [1, 0]]
+lab_diuron_ng_l: F1=0.600, AUC=0.743, N_pos_test=12, CM=[[5, 0], [4, 3]]
+lab_mcpa_ng_l: SIN POSITIVOS EN TEST (N_pos_test=0) — no es posible evaluar level.
+lab_mecoprop_ng_l: F1=0.545, AUC=0.806, N_pos_test=13, CM=[[5, 4], [1, 3]]
+lab_oit_ng_l: F1=1.000, AUC=1.000, N_pos_test=8, CM=[[6, 0], [0, 2]]
+lab_4-&5-methylbenzotriazole_ng_l: F1=0.200, AUC=0.533, N_pos_test=13, CM=[[4, 6], [2, 1]]
+lab_benzotriazole_ng_l: F1=0.600, AUC=0.690, N_pos_test=13, CM=[[6, 1], [3, 3]]
+lab_deet_ng_l: F1=0.857, AUC=0.900, N_pos_test=13, CM=[[9, 1], [0, 3]]
+
+Métricas guardadas: metrics_presence_by_contaminant.csv, metrics_level_by_contaminant.csv

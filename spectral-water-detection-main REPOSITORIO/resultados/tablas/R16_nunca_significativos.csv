@@ -1,0 +1,9 @@
+tipo,contaminante,n_combinaciones,n_q_lt_005,rho_medio
+convencional,ntot,9,0,0.34573842328953464
+organico,triclosan,9,0,0.030113203305567177
+organico,4-&5-methylbenzotriazole,9,0,-0.03568569961233616
+organico,6ppd-quinone,9,0,-0.1517573891910743
+organico,caffeine,9,0,-0.43407193181420484
+organico,mecoprop,9,0,-0.4735458076738909
+organico,hmmm,9,0,-0.5052302797022041
+organico,carbendazim,9,0,-0.5962739175216576

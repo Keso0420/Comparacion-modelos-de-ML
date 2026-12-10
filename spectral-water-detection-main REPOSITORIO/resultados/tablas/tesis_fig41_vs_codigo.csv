@@ -1,0 +1,9 @@
+paso_declarado_fig_4_1,implementado_en_el_repositorio,evidencia,veredicto
+"Dataset Lechevalier: 5.801 imagenes, 29 contaminantes, 400-800 nm, 25 semanas","El CSV trae 5 799 espectros (5 544 validos), 200 bandas 400-798 nm, 20 organicos + 9 convencionales",E2 R01; exploratorio_resumen.json,parcial
+"Preprocesamiento: carga ENVI, control de calidad, extraccion de espectros, normalizacion",No se lee ENVI (se usan los espectros ya extraidos por Eawag); filtro de validez agregado en la reparacion (P14); normalizacion ajustada con todo el dataset (P31),"E1 P14, P31",parcial
+SVM y XGBoost con matriz 2D; LSTM con tensor 3D,"Implementado: .npz clasico (n, f) y secuencial (n, 200, 1); el LSTM recorre las bandas como pasos de tiempo (P38)",E1 P38,se_sostiene
+Deteccion binaria: normal frente a anomalo (filtro inicial),"Un clasificador binario por contaminante: concentracion >= LOQ promedio, con el baseline sintetico como clase 0 (P26-P28); no detecta eventos anomalos",E1 P26-P28; E2 R15,no_se_sostiene
+Clasificacion multiclase de 29 tipos de contaminantes tras la deteccion,No existe en el codigo (0 apariciones de una etapa multiclase de contaminantes); solo el control C3 clasifica eventos,scripts/comparar_tesis.py (grep); E2 R15,no_se_sostiene
+"Criterios cumplidos: AUC > 0,65; F1 > 0,6; brecha < 15,2 %","V4 usa categorias de calidad propias (excelente/buena/regular/pobre) y v2 calcula brechas; la figura da 15,2 % mientras la Tabla 4.1 da 15 % (F1) y 20 % (exactitud)",E1; Tabla 4.1 (PDF p. 44),parcial
+Validacion temporal estricta (estabilidad temporal),No en V4 ni en el generador espectral (split aleatorio); v2 divide cronologicamente sin gap,"E1 P30, P42; E2 R13, R17",no_se_sostiene
+"Modelo validado: contaminante detectado, nivel de confianza, tiempo de respuesta",No hay medicion de tiempo de respuesta ni nivel de confianza calibrado en el codigo (0 coincidencias de busqueda),grep sobre scripts/ (nucleo),no_se_sostiene

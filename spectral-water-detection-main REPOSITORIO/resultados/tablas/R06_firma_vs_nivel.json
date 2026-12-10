@@ -1,0 +1,11 @@
+{
+ "lambda_max_espectro_medio": 682.0,
+ "corr_abs_firma_vs_espectro_medio_mediana": 0.894941215213715,
+ "corr_min": -0.9132155564699447,
+ "corr_max": 0.9838328956081279,
+ "n_firmas_corr_gt_0.8": 16,
+ "sd_firma_relativa_mediana": 0.025833153870464455,
+ "firma_relativa_media_mediana": 0.15697215356155636,
+ "firma_relativa_media_min": -0.16591796644460707,
+ "firma_relativa_media_max": 0.2942168802965175
+}

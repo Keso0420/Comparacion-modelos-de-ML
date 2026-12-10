@@ -1,0 +1,114 @@
+Iniciando la carga y preparación de datos...
+Datos listos. Tamaño del set de entrenamiento: 3780 muestras.
+
+Modelo Transformer creado (versión simple):
+SpectralTransformer(
+  (embedding): Linear(in_features=200, out_features=32, bias=True)
+  (pos_encoder): PositionalEncoding(
+    (dropout): Dropout(p=0.1, inplace=False)
+  )
+  (transformer_encoder): TransformerEncoder(
+    (layers): ModuleList(
+      (0-1): 2 x TransformerEncoderLayer(
+        (self_attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=32, out_features=32, bias=True)
+        )
+        (linear1): Linear(in_features=32, out_features=2048, bias=True)
+        (dropout): Dropout(p=0.1, inplace=False)
+        (linear2): Linear(in_features=2048, out_features=32, bias=True)
+        (norm1): LayerNorm((32,), eps=1e-05, elementwise_affine=True, bias=True)
+        (norm2): LayerNorm((32,), eps=1e-05, elementwise_affine=True, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+      )
+    )
+  )
+  (regressor): Linear(in_features=32, out_features=1, bias=True)
+)
+
+Iniciando entrenamiento...
+Epoch 20/200, Pérdida Promedio: 945.1305
+Epoch 40/200, Pérdida Promedio: 333.0562
+Epoch 60/200, Pérdida Promedio: 272.1248
+Epoch 80/200, Pérdida Promedio: 245.1547
+Epoch 100/200, Pérdida Promedio: 235.3626
+Epoch 120/200, Pérdida Promedio: 215.8085
+Epoch 140/200, Pérdida Promedio: 218.7367
+Epoch 160/200, Pérdida Promedio: 228.0432
+Epoch 180/200, Pérdida Promedio: 205.2998
+Epoch 200/200, Pérdida Promedio: 194.9903
+Entrenamiento finalizado.
+
+Pérdida (MSE) en el conjunto de prueba: 115.2591
+
+--- Muestra de Predicciones Individuales ---
+
+[Muestra de prueba #1]
+  > Predicción: 143.14
+  > Valor Real: 136.62
+  > Diferencia: 6.52
+
+[Muestra de prueba #2]
+  > Predicción: 106.01
+  > Valor Real: 101.97
+  > Diferencia: 4.05
+
+[Muestra de prueba #3]
+  > Predicción: 111.24
+  > Valor Real: 84.45
+  > Diferencia: 26.80
+
+[Muestra de prueba #4]
+  > Predicción: 58.04
+  > Valor Real: 60.78
+  > Diferencia: 2.75
+
+[Muestra de prueba #5]
+  > Predicción: 55.30
+  > Valor Real: 55.64
+  > Diferencia: 0.35
+
+[Muestra de prueba #6]
+  > Predicción: 97.30
+  > Valor Real: 100.24
+  > Diferencia: 2.94
+
+[Muestra de prueba #7]
+  > Predicción: 172.47
+  > Valor Real: 166.68
+  > Diferencia: 5.80
+
+[Muestra de prueba #8]
+  > Predicción: 68.98
+  > Valor Real: 89.66
+  > Diferencia: 20.68
+
+[Muestra de prueba #9]
+  > Predicción: 56.23
+  > Valor Real: 51.67
+  > Diferencia: 4.56
+
+[Muestra de prueba #10]
+  > Predicción: 138.75
+  > Valor Real: 142.54
+  > Diferencia: 3.79
+
+-------------------------------------------
+
+--- Métricas de regresión ---
+MSE : 115.2591
+RMSE: 10.7359
+MAE : 7.3523
+R²  : 0.9272
+
+Usando los umbrales del paper para clasificación: Bajo (<50.0) y Alto (>150.0).
+
+F1-Score (método paper): 0.9086
+AUC (método paper): 1.0000
+
+--- Comparación Final con el Paper (para Turbidez) ---
+Métrica      | Tu Transformer | Paper (LSTM)
+-------------|----------------|---------------
+F1-Score     | 0.9086         | 0.5490
+AUC          | 1.0000         | 0.6880
+-------------------------------------------------

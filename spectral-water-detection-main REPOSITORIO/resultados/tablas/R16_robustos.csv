@@ -1,0 +1,14 @@
+tipo,contaminante,n_combinaciones,n_q_lt_005,rho_medio
+convencional,turbidity,9,9,0.6680516295161838
+convencional,tss,9,9,0.6353035699758565
+convencional,nsol,9,9,0.4276214082220305
+convencional,so4,9,8,0.3963887137347022
+convencional,nh4,9,9,0.3788502367089307
+convencional,po4,9,9,0.3653893590829391
+convencional,doc,9,9,0.3097507172965741
+organico,hydrochlorthiazide,9,9,0.5972125357253395
+organico,benzotriazole,9,9,0.4578509269719338
+organico,diclofenac,9,9,0.4316726559066914
+organico,candesartan,9,9,0.4316078057709183
+organico,citalopram,9,8,0.37943583692514726
+organico,acesulfame,9,7,0.10738943468758487

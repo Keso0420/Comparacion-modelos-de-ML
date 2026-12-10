@@ -1,0 +1,178 @@
+Cargando datos...
+Epoch 50/200, loss=0.3700
+Epoch 100/200, loss=0.1116
+Epoch 150/200, loss=0.1250
+Epoch 200/200, loss=0.1229
+
+--- lab_turbidity_ntu ---
+F1-score: 0.821, AUC: 0.858
+Matriz de confusión:
+[[29 15]
+ [ 6 48]]
+
+--- lab_tss_mg_l ---
+F1-score: 0.286, AUC: 0.842
+Matriz de confusión:
+[[92  0]
+ [ 5  1]]
+
+--- lab_doc_mg_l ---
+F1-score: 0.732, AUC: 0.767
+Matriz de confusión:
+[[27 14]
+ [16 41]]
+
+--- lab_toc_mg_l ---
+F1-score: 0.444, AUC: 0.763
+Matriz de confusión:
+[[91  0]
+ [ 5  2]]
+
+--- lab_nsol_mg_l ---
+F1-score: 0.727, AUC: 0.767
+Matriz de confusión:
+[[28 14]
+ [16 40]]
+
+--- lab_ntot_mg_l ---
+F1-score: 0.250, AUC: 0.733
+Matriz de confusión:
+[[91  0]
+ [ 6  1]]
+
+--- lab_nh4_mg_l ---
+F1-score: 0.667, AUC: 0.727
+Matriz de confusión:
+[[26 19]
+ [17 36]]
+
+--- lab_po4_mg_l ---
+F1-score: 0.698, AUC: 0.770
+Matriz de confusión:
+[[29 20]
+ [12 37]]
+
+--- lab_so4_mg_l ---
+F1-score: 0.690, AUC: 0.759
+Matriz de confusión:
+[[22 31]
+ [ 5 40]]
+
+--- lab_acesulfame_ng_l ---
+F1-score: 1.000, AUC: 1.000
+Matriz de confusión:
+[[85  0]
+ [ 0 13]]
+
+--- lab_caffeine_ng_l ---
+F1-score: 1.000, AUC: 1.000
+Matriz de confusión:
+[[85  0]
+ [ 0 13]]
+
+--- lab_cyclamate_ng_l ---
+F1-score: 1.000, AUC: 1.000
+Matriz de confusión:
+[[85  0]
+ [ 0 13]]
+
+--- lab_candesartan_ng_l ---
+F1-score: 1.000, AUC: 1.000
+Matriz de confusión:
+[[85  0]
+ [ 0 13]]
+
+--- lab_citalopram_ng_l ---
+F1-score: 0.889, AUC: 0.992
+Matriz de confusión:
+[[88  2]
+ [ 0  8]]
+
+--- lab_diclofenac_ng_l ---
+F1-score: 1.000, AUC: 1.000
+Matriz de confusión:
+[[85  0]
+ [ 0 13]]
+
+--- lab_hydrochlorthiazide_ng_l ---
+F1-score: 1.000, AUC: 1.000
+Matriz de confusión:
+[[85  0]
+ [ 0 13]]
+
+--- lab_triclosan_ng_l ---
+F1-score: 0.000, AUC: 0.961
+Matriz de confusión:
+[[93  2]
+ [ 3  0]]
+
+--- lab_13-diphenylguanidine_ng_l ---
+F1-score: 1.000, AUC: 1.000
+Matriz de confusión:
+[[85  0]
+ [ 0 13]]
+
+--- lab_6ppd-quinone_ng_l ---
+F1-score: 0.952, AUC: 0.992
+Matriz de confusión:
+[[87  1]
+ [ 0 10]]
+
+--- lab_hmmm_ng_l ---
+F1-score: 1.000, AUC: 1.000
+Matriz de confusión:
+[[85  0]
+ [ 0 13]]
+
+--- lab_24-d_ng_l ---
+F1-score: 0.000, AUC: nan
+Matriz de confusión:
+[[98]]
+
+--- lab_carbendazim_ng_l ---
+F1-score: 1.000, AUC: 1.000
+Matriz de confusión:
+[[97  0]
+ [ 0  1]]
+
+--- lab_diuron_ng_l ---
+F1-score: 1.000, AUC: 1.000
+Matriz de confusión:
+[[86  0]
+ [ 0 12]]
+
+--- lab_mcpa_ng_l ---
+F1-score: 0.000, AUC: nan
+Matriz de confusión:
+[[97  1]
+ [ 0  0]]
+
+--- lab_mecoprop_ng_l ---
+F1-score: 0.960, AUC: 1.000
+Matriz de confusión:
+[[85  0]
+ [ 1 12]]
+
+--- lab_oit_ng_l ---
+F1-score: 0.941, AUC: 0.997
+Matriz de confusión:
+[[89  1]
+ [ 0  8]]
+
+--- lab_4-&5-methylbenzotriazole_ng_l ---
+F1-score: 1.000, AUC: 1.000
+Matriz de confusión:
+[[85  0]
+ [ 0 13]]
+
+--- lab_benzotriazole_ng_l ---
+F1-score: 1.000, AUC: 1.000
+Matriz de confusión:
+[[85  0]
+ [ 0 13]]
+
+--- lab_deet_ng_l ---
+F1-score: 1.000, AUC: 1.000
+Matriz de confusión:
+[[85  0]
+ [ 0 13]]

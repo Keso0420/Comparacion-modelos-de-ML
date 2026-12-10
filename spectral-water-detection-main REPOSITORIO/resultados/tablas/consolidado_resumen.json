@@ -1,0 +1,1096 @@
+{
+  "generador": {
+    "n_contaminantes": 20,
+    "n_con_clase0_en_original": 0,
+    "pos_total_media": 0.737040282960368,
+    "n_baseline_medio": 33.7,
+    "n_final_medio": 157.1,
+    "factor_aumento_medio": 2.320084443656418
+  },
+  "R09": {
+    "n_modelos": 60,
+    "acc_media_por_modelo": {
+      "LSTM": 0.8549,
+      "SVM": 0.9226,
+      "XGBoost": 0.9134
+    },
+    "auc_media_por_modelo": {
+      "LSTM": 0.7566,
+      "SVM": 0.9291,
+      "XGBoost": 0.9289
+    },
+    "n_modelos_acc_ge_099": 4,
+    "n_modelos_acc_ge_090": 37,
+    "n_contaminantes_mejor_acc_ge_099": 3,
+    "n_contaminantes_mejor_acc_ge_090": 18,
+    "n_contaminantes_mejor_acc_eq_1": 3,
+    "contaminantes_acc_1": [
+      "4-&5-methylbenzotriazole",
+      "hmmm",
+      "mcpa"
+    ],
+    "ensemble_acc_media": 0.9486653335791266,
+    "n_ensembles": 18
+  },
+  "R10": {
+    "brecha_media_por_modelo": {
+      "LSTM": 6.652,
+      "SVM": 5.555,
+      "XGBoost": 8.063
+    },
+    "brecha_mediana": 4.999999999999998,
+    "frac_brecha_lt_10": 0.8333333333333334,
+    "n_calidad": {
+      "excellent": 21,
+      "good": 16,
+      "poor": 14,
+      "fair": 9
+    }
+  },
+  "R11": [
+    {
+      "modelo": "SVM",
+      "estrategia_vs_raw": "combined",
+      "n": 20,
+      "delta_auc_medio": 0.0222,
+      "ic95_inf": 0.0067,
+      "ic95_sup": 0.0418,
+      "n_mejora": 10,
+      "n_empeora": 3,
+      "wilcoxon_p": 0.0071,
+      "delta_acc_medio": 0.0115
+    },
+    {
+      "modelo": "SVM",
+      "estrategia_vs_raw": "spectral_only",
+      "n": 20,
+      "delta_auc_medio": 0.026,
+      "ic95_inf": 0.0028,
+      "ic95_sup": 0.0521,
+      "n_mejora": 9,
+      "n_empeora": 5,
+      "wilcoxon_p": 0.0355,
+      "delta_acc_medio": 0.024
+    },
+    {
+      "modelo": "XGBoost",
+      "estrategia_vs_raw": "combined",
+      "n": 20,
+      "delta_auc_medio": 0.0992,
+      "ic95_inf": 0.0403,
+      "ic95_sup": 0.1592,
+      "n_mejora": 14,
+      "n_empeora": 3,
+      "wilcoxon_p": 0.0113,
+      "delta_acc_medio": 0.1192
+    },
+    {
+      "modelo": "XGBoost",
+      "estrategia_vs_raw": "spectral_only",
+      "n": 20,
+      "delta_auc_medio": 0.1102,
+      "ic95_inf": 0.0555,
+      "ic95_sup": 0.1683,
+      "n_mejora": 16,
+      "n_empeora": 2,
+      "wilcoxon_p": 0.0028,
+      "delta_acc_medio": 0.1227
+    }
+  ],
+  "R11_bonus_aplicado_frac_auto": 1.0,
+  "R11_bonus_aplicado_n_auto": 60,
+  "R11_n_modelos_auto": 60,
+  "R12": [
+    {
+      "rendimiento": "mejor_acc",
+      "n": 20,
+      "pearson": 0.5742,
+      "spearman": -0.4877,
+      "p_spearman": 0.0291,
+      "ic95_inf": -0.8984,
+      "ic95_sup": 0.1342,
+      "parcial_ctrl_n": -0.4722,
+      "p_parcial": 0.0412,
+      "rho_calidad_vs_n": -0.17,
+      "p_calidad_vs_n": 0.4736
+    },
+    {
+      "rendimiento": "auc_medio_svm_xgb",
+      "n": 20,
+      "pearson": 0.281,
+      "spearman": 0.004,
+      "p_spearman": 0.9866,
+      "ic95_inf": -0.5283,
+      "ic95_sup": 0.5044,
+      "parcial_ctrl_n": 0.0711,
+      "p_parcial": 0.7724,
+      "rho_calidad_vs_n": -0.17,
+      "p_calidad_vs_n": 0.4736
+    }
+  ],
+  "train_gridsearch": {
+    "n_modelos": 58,
+    "n_binary": 52,
+    "acc_media_binary": {
+      "lstm": 0.8458,
+      "svm": 0.93,
+      "xgboost": 0.9474
+    },
+    "auc_media_binary": {
+      "lstm": 0.6832,
+      "svm": 0.9271,
+      "xgboost": 0.9489
+    },
+    "n_acc_ge_099_binary": 6,
+    "n_contaminantes": 20
+  },
+  "R17": {
+    "n_modelos": 42,
+    "n_contaminantes": 21,
+    "acc_media": {
+      "SVM": 0.87,
+      "XGBOOST": 0.7846
+    },
+    "auc_media": {
+      "SVM": 0.613,
+      "XGBOOST": 0.6968
+    },
+    "acc_mayoritaria_media": 0.8664508996086697,
+    "n_modelos_no_superan_mayoritaria": 38,
+    "n_auc_lt_0.6": 11,
+    "n_auc_ge_0.8": 8,
+    "desplazamiento_abs_medio": 0.1583102833812228
+  },
+  "R13": [
+    {
+      "tipo": "convencional",
+      "objetivo": "mediana",
+      "n": 81,
+      "auc_aleatorio": 0.7874,
+      "auc_estricto": 0.7283,
+      "caida_media": 0.0592,
+      "frac_estricto_lt_05": 0.0,
+      "frac_estricto_gt_06": 0.9877
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "loq",
+      "n": 81,
+      "auc_aleatorio": 0.8932,
+      "auc_estricto": 0.3865,
+      "caida_media": 0.5067,
+      "frac_estricto_lt_05": 0.642,
+      "frac_estricto_gt_06": 0.2963
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "n": 162,
+      "auc_aleatorio": 0.7997,
+      "auc_estricto": 0.6234,
+      "caida_media": 0.1763,
+      "frac_estricto_lt_05": 0.2716,
+      "frac_estricto_gt_06": 0.5864
+    }
+  ],
+  "R14": [
+    {
+      "tipo": "convencional",
+      "objetivo": "mediana",
+      "n_pruebas": 81,
+      "n_p_lt_005": 68,
+      "n_q_lt_005": 60,
+      "auc_media": 0.7283,
+      "auc_mediana": 0.705,
+      "frac_auc_gt_05": 1.0,
+      "auc_dummy_estratificado": 0.4646
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "loq",
+      "n_pruebas": 81,
+      "n_p_lt_005": 12,
+      "n_q_lt_005": 11,
+      "auc_media": 0.3865,
+      "auc_mediana": 0.3553,
+      "frac_auc_gt_05": 0.358,
+      "auc_dummy_estratificado": 0.4306
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "n_pruebas": 162,
+      "n_p_lt_005": 62,
+      "n_q_lt_005": 54,
+      "auc_media": 0.6234,
+      "auc_mediana": 0.6352,
+      "frac_auc_gt_05": 0.7284,
+      "auc_dummy_estratificado": 0.512
+    }
+  ],
+  "R14_significativos_q05": [
+    {
+      "tipo": "convencional",
+      "contaminante": "doc",
+      "objetivo": "mediana",
+      "n_q_lt_005": 9
+    },
+    {
+      "tipo": "convencional",
+      "contaminante": "nh4",
+      "objetivo": "mediana",
+      "n_q_lt_005": 9
+    },
+    {
+      "tipo": "convencional",
+      "contaminante": "nsol",
+      "objetivo": "mediana",
+      "n_q_lt_005": 6
+    },
+    {
+      "tipo": "convencional",
+      "contaminante": "po4",
+      "objetivo": "mediana",
+      "n_q_lt_005": 9
+    },
+    {
+      "tipo": "convencional",
+      "contaminante": "so4",
+      "objetivo": "mediana",
+      "n_q_lt_005": 9
+    },
+    {
+      "tipo": "convencional",
+      "contaminante": "toc",
+      "objetivo": "mediana",
+      "n_q_lt_005": 4
+    },
+    {
+      "tipo": "convencional",
+      "contaminante": "tss",
+      "objetivo": "mediana",
+      "n_q_lt_005": 5
+    },
+    {
+      "tipo": "convencional",
+      "contaminante": "turbidity",
+      "objetivo": "mediana",
+      "n_q_lt_005": 9
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "13-diphenylguanidine",
+      "objetivo": "mediana",
+      "n_q_lt_005": 1
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "24-d",
+      "objetivo": "loq",
+      "n_q_lt_005": 4
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "6ppd-quinone",
+      "objetivo": "loq",
+      "n_q_lt_005": 7
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "acesulfame",
+      "objetivo": "mediana",
+      "n_q_lt_005": 4
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "benzotriazole",
+      "objetivo": "mediana",
+      "n_q_lt_005": 8
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "candesartan",
+      "objetivo": "mediana",
+      "n_q_lt_005": 8
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "citalopram",
+      "objetivo": "mediana",
+      "n_q_lt_005": 8
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "cyclamate",
+      "objetivo": "mediana",
+      "n_q_lt_005": 4
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "diclofenac",
+      "objetivo": "mediana",
+      "n_q_lt_005": 8
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "hydrochlorthiazide",
+      "objetivo": "mediana",
+      "n_q_lt_005": 9
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "oit",
+      "objetivo": "mediana",
+      "n_q_lt_005": 4
+    }
+  ],
+  "R14_robustos": [
+    {
+      "tipo": "convencional",
+      "objetivo": "mediana",
+      "contaminante": "doc",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 9,
+      "auc_medio": 0.6667,
+      "auc_max": 0.702
+    },
+    {
+      "tipo": "convencional",
+      "objetivo": "mediana",
+      "contaminante": "nh4",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 9,
+      "auc_medio": 0.7049,
+      "auc_max": 0.7625
+    },
+    {
+      "tipo": "convencional",
+      "objetivo": "mediana",
+      "contaminante": "po4",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 9,
+      "auc_medio": 0.7048,
+      "auc_max": 0.751
+    },
+    {
+      "tipo": "convencional",
+      "objetivo": "mediana",
+      "contaminante": "so4",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 9,
+      "auc_medio": 0.7141,
+      "auc_max": 0.7532
+    },
+    {
+      "tipo": "convencional",
+      "objetivo": "mediana",
+      "contaminante": "turbidity",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 9,
+      "auc_medio": 0.8014,
+      "auc_max": 0.8701
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "loq",
+      "contaminante": "6ppd-quinone",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 7,
+      "auc_medio": 0.6655,
+      "auc_max": 0.7305
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "contaminante": "benzotriazole",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 8,
+      "auc_medio": 0.8038,
+      "auc_max": 0.8761
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "contaminante": "candesartan",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 8,
+      "auc_medio": 0.7063,
+      "auc_max": 0.8085
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "contaminante": "citalopram",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 8,
+      "auc_medio": 0.7772,
+      "auc_max": 0.8535
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "contaminante": "diclofenac",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 8,
+      "auc_medio": 0.7804,
+      "auc_max": 0.8505
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "contaminante": "hydrochlorthiazide",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 9,
+      "auc_medio": 0.8556,
+      "auc_max": 0.9143
+    }
+  ],
+  "R14_nunca": [
+    {
+      "tipo": "convencional",
+      "objetivo": "mediana",
+      "contaminante": "ntot",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "auc_medio": 0.6675,
+      "auc_max": 0.7281
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "loq",
+      "contaminante": "carbendazim",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "auc_medio": 0.3082,
+      "auc_max": 0.664
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "loq",
+      "contaminante": "citalopram",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "auc_medio": 0.2807,
+      "auc_max": 0.4503
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "loq",
+      "contaminante": "diuron",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "auc_medio": 0.1503,
+      "auc_max": 0.4808
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "loq",
+      "contaminante": "mcpa",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "auc_medio": 0.515,
+      "auc_max": 0.9147
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "loq",
+      "contaminante": "mecoprop",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "auc_medio": 0.1489,
+      "auc_max": 0.3133
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "loq",
+      "contaminante": "oit",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "auc_medio": 0.2522,
+      "auc_max": 0.4589
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "loq",
+      "contaminante": "triclosan",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "auc_medio": 0.5296,
+      "auc_max": 0.7298
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "contaminante": "4-&5-methylbenzotriazole",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "auc_medio": 0.5169,
+      "auc_max": 0.7305
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "contaminante": "6ppd-quinone",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "auc_medio": 0.4951,
+      "auc_max": 0.6277
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "contaminante": "caffeine",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "auc_medio": 0.3382,
+      "auc_max": 0.5795
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "contaminante": "carbendazim",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "auc_medio": 0.5432,
+      "auc_max": 1.0
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "contaminante": "deet",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "auc_medio": 0.4977,
+      "auc_max": 0.6568
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "contaminante": "diuron",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "auc_medio": 0.8223,
+      "auc_max": 0.9688
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "contaminante": "hmmm",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "auc_medio": 0.5712,
+      "auc_max": 0.7215
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "contaminante": "mecoprop",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "auc_medio": 0.5518,
+      "auc_max": 0.7151
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "contaminante": "triclosan",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "auc_medio": 0.5008,
+      "auc_max": 0.6503
+    }
+  ],
+  "R14_auc_dentro_de_fold": [
+    {
+      "tipo": "convencional",
+      "objetivo": "mediana",
+      "features": "combined",
+      "auc_medio_por_fold": 0.751,
+      "folds_validos_medios": 4.7778
+    },
+    {
+      "tipo": "convencional",
+      "objetivo": "mediana",
+      "features": "raw_only",
+      "auc_medio_por_fold": 0.7405,
+      "folds_validos_medios": 4.7778
+    },
+    {
+      "tipo": "convencional",
+      "objetivo": "mediana",
+      "features": "spectral_only",
+      "auc_medio_por_fold": 0.7575,
+      "folds_validos_medios": 4.7778
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "loq",
+      "features": "combined",
+      "auc_medio_por_fold": 0.5694,
+      "folds_validos_medios": 1.8889
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "loq",
+      "features": "raw_only",
+      "auc_medio_por_fold": 0.6039,
+      "folds_validos_medios": 1.8889
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "loq",
+      "features": "spectral_only",
+      "auc_medio_por_fold": 0.5242,
+      "folds_validos_medios": 1.8889
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "features": "combined",
+      "auc_medio_por_fold": 0.6502,
+      "folds_validos_medios": 2.9444
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "features": "raw_only",
+      "auc_medio_por_fold": 0.6543,
+      "folds_validos_medios": 2.9444
+    },
+    {
+      "tipo": "organico",
+      "objetivo": "mediana",
+      "features": "spectral_only",
+      "auc_medio_por_fold": 0.6359,
+      "folds_validos_medios": 2.9444
+    }
+  ],
+  "R16": [
+    {
+      "tipo": "convencional",
+      "n_pruebas": 81,
+      "n_p_lt_005": 69,
+      "n_q_lt_005": 66,
+      "rho_medio": 0.4343,
+      "r2_medio": 0.2339,
+      "frac_r2_gt_0": 0.8704,
+      "r2_max": 0.8401
+    },
+    {
+      "tipo": "organico",
+      "n_pruebas": 162,
+      "n_p_lt_005": 70,
+      "n_q_lt_005": 69,
+      "rho_medio": 0.0435,
+      "r2_medio": -0.1324,
+      "frac_r2_gt_0": 0.5864,
+      "r2_max": 0.8944
+    }
+  ],
+  "R16_robustos": [
+    {
+      "tipo": "convencional",
+      "contaminante": "doc",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 9,
+      "rho_medio": 0.3098
+    },
+    {
+      "tipo": "convencional",
+      "contaminante": "nh4",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 9,
+      "rho_medio": 0.3789
+    },
+    {
+      "tipo": "convencional",
+      "contaminante": "nsol",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 9,
+      "rho_medio": 0.4276
+    },
+    {
+      "tipo": "convencional",
+      "contaminante": "po4",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 9,
+      "rho_medio": 0.3654
+    },
+    {
+      "tipo": "convencional",
+      "contaminante": "so4",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 8,
+      "rho_medio": 0.3964
+    },
+    {
+      "tipo": "convencional",
+      "contaminante": "tss",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 9,
+      "rho_medio": 0.6353
+    },
+    {
+      "tipo": "convencional",
+      "contaminante": "turbidity",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 9,
+      "rho_medio": 0.6681
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "acesulfame",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 7,
+      "rho_medio": 0.1074
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "benzotriazole",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 9,
+      "rho_medio": 0.4579
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "candesartan",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 9,
+      "rho_medio": 0.4316
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "citalopram",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 8,
+      "rho_medio": 0.3794
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "diclofenac",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 9,
+      "rho_medio": 0.4317
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "hydrochlorthiazide",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 9,
+      "rho_medio": 0.5972
+    }
+  ],
+  "R16_nunca": [
+    {
+      "tipo": "convencional",
+      "contaminante": "ntot",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "rho_medio": 0.3457
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "4-&5-methylbenzotriazole",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "rho_medio": -0.0357
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "6ppd-quinone",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "rho_medio": -0.1518
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "caffeine",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "rho_medio": -0.4341
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "carbendazim",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "rho_medio": -0.5963
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "hmmm",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "rho_medio": -0.5052
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "mecoprop",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "rho_medio": -0.4735
+    },
+    {
+      "tipo": "organico",
+      "contaminante": "triclosan",
+      "n_combinaciones": 9,
+      "n_q_lt_005": 0,
+      "rho_medio": 0.0301
+    }
+  ],
+  "R16_rho_dentro_de_fold": [
+    {
+      "tipo": "convencional",
+      "features": "combined",
+      "media": 0.5437
+    },
+    {
+      "tipo": "convencional",
+      "features": "raw_only",
+      "media": 0.5087
+    },
+    {
+      "tipo": "convencional",
+      "features": "spectral_only",
+      "media": 0.5365
+    },
+    {
+      "tipo": "organico",
+      "features": "combined",
+      "media": 0.4051
+    },
+    {
+      "tipo": "organico",
+      "features": "raw_only",
+      "media": 0.3586
+    },
+    {
+      "tipo": "organico",
+      "features": "spectral_only",
+      "media": 0.4121
+    }
+  ],
+  "C1": [
+    {
+      "control": "C1a_baseline_todo_el_resto (como el generador)",
+      "features": "raw_only",
+      "valor": 0.9479
+    },
+    {
+      "control": "C1a_baseline_todo_el_resto (como el generador)",
+      "features": "spectral_only",
+      "valor": 0.9819
+    },
+    {
+      "control": "C1b_baseline_solo_mismos_dias",
+      "features": "raw_only",
+      "valor": 0.874
+    },
+    {
+      "control": "C1b_baseline_solo_mismos_dias",
+      "features": "spectral_only",
+      "valor": 0.9116
+    },
+    {
+      "control": "C1c_baseline_solo_otros_dias",
+      "features": "raw_only",
+      "valor": 0.9497
+    },
+    {
+      "control": "C1c_baseline_solo_otros_dias",
+      "features": "spectral_only",
+      "valor": 0.9828
+    }
+  ],
+  "C3": [
+    {
+      "features": "raw_only",
+      "modelo": "logistica",
+      "valor": 0.9767,
+      "esquema": "StratifiedKFold5 (azar=0.25, mayoritaria=0.30)"
+    },
+    {
+      "features": "raw_only",
+      "modelo": "xgboost",
+      "valor": 0.8023,
+      "esquema": "StratifiedKFold5 (azar=0.25, mayoritaria=0.30)"
+    },
+    {
+      "features": "spectral_only",
+      "modelo": "logistica",
+      "valor": 1.0,
+      "esquema": "StratifiedKFold5 (azar=0.25, mayoritaria=0.30)"
+    },
+    {
+      "features": "spectral_only",
+      "modelo": "xgboost",
+      "valor": 0.9535,
+      "esquema": "StratifiedKFold5 (azar=0.25, mayoritaria=0.30)"
+    }
+  ],
+  "C2": [
+    {
+      "control": "C2_etiquetas_permutadas",
+      "contaminant": "benzotriazole",
+      "mean": 0.9667,
+      "std": 0.0129,
+      "count": 6
+    },
+    {
+      "control": "C2_etiquetas_permutadas",
+      "contaminant": "caffeine",
+      "mean": 0.9458,
+      "std": 0.0188,
+      "count": 6
+    },
+    {
+      "control": "C2_etiquetas_permutadas",
+      "contaminant": "diuron",
+      "mean": 0.9414,
+      "std": 0.0266,
+      "count": 6
+    },
+    {
+      "control": "referencia_original_reparado",
+      "contaminant": "benzotriazole",
+      "mean": 0.925,
+      "std": 0.0354,
+      "count": 2
+    },
+    {
+      "control": "referencia_original_reparado",
+      "contaminant": "caffeine",
+      "mean": 0.925,
+      "std": 0.0354,
+      "count": 2
+    },
+    {
+      "control": "referencia_original_reparado",
+      "contaminant": "diuron",
+      "mean": 0.973,
+      "std": 0.0,
+      "count": 2
+    }
+  ],
+  "C2_auc": [
+    {
+      "control": "C2_etiquetas_permutadas",
+      "contaminant": "benzotriazole",
+      "test_auc": 0.9531
+    },
+    {
+      "control": "C2_etiquetas_permutadas",
+      "contaminant": "caffeine",
+      "test_auc": 0.9669
+    },
+    {
+      "control": "C2_etiquetas_permutadas",
+      "contaminant": "diuron",
+      "test_auc": 0.9519
+    },
+    {
+      "control": "referencia_original_reparado",
+      "contaminant": "benzotriazole",
+      "test_auc": 0.9286
+    },
+    {
+      "control": "referencia_original_reparado",
+      "contaminant": "caffeine",
+      "test_auc": 0.9221
+    },
+    {
+      "control": "referencia_original_reparado",
+      "contaminant": "diuron",
+      "test_auc": 0.9849
+    }
+  ],
+  "C4": [
+    {
+      "control": "C4_referencia_con_baseline_y_augmentation",
+      "model": "SVM",
+      "test_accuracy_mean": 0.709,
+      "test_accuracy_std": 0.1399,
+      "test_auc_mean": 0.759,
+      "test_auc_std": 0.2029
+    },
+    {
+      "control": "C4_referencia_con_baseline_y_augmentation",
+      "model": "XGBoost",
+      "test_accuracy_mean": 0.7366,
+      "test_accuracy_std": 0.163,
+      "test_auc_mean": 0.8103,
+      "test_auc_std": 0.1669
+    },
+    {
+      "control": "C4_sin_baseline_ni_augmentation",
+      "model": "SVM",
+      "test_accuracy_mean": 0.6858,
+      "test_accuracy_std": 0.2062,
+      "test_auc_mean": 0.7728,
+      "test_auc_std": 0.2522
+    },
+    {
+      "control": "C4_sin_baseline_ni_augmentation",
+      "model": "XGBoost",
+      "test_accuracy_mean": 0.7603,
+      "test_accuracy_std": 0.1368,
+      "test_auc_mean": 0.8456,
+      "test_auc_std": 0.1267
+    }
+  ],
+  "C4_n": {
+    "C4_referencia_con_baseline_y_augmentation": 20,
+    "C4_sin_baseline_ni_augmentation": 20
+  },
+  "R18": {
+    "casos": [
+      {
+        "contaminante": "diuron",
+        "objetivo": "mediana",
+        "tipo": "organico",
+        "media": 0.9395,
+        "p_valor": 0.2289,
+        "q_valor_BH": 0.3514
+      },
+      {
+        "contaminante": "hydrochlorthiazide",
+        "objetivo": "mediana",
+        "tipo": "organico",
+        "media": 0.9143,
+        "p_valor": 0.005,
+        "q_valor_BH": 0.0336
+      },
+      {
+        "contaminante": "tss",
+        "objetivo": "mediana",
+        "tipo": "convencional",
+        "media": 0.9079,
+        "p_valor": 0.0196,
+        "q_valor_BH": 0.0485
+      }
+    ],
+    "top_features": {
+      "diuron": [
+        "Violet_max",
+        "max_abs_first_derivative",
+        "min_reflectance",
+        "std_first_derivative",
+        "mean_abs_second_derivative"
+      ],
+      "hydrochlorthiazide": [
+        "Blue_min",
+        "min_reflectance",
+        "Blue_mean",
+        "Red_range",
+        "kurtosis_reflectance"
+      ],
+      "tss": [
+        "kurtosis_reflectance",
+        "Violet_std",
+        "mean_reflectance",
+        "Yellow_range",
+        "mean_peak_prominence"
+      ]
+    }
+  }
+}

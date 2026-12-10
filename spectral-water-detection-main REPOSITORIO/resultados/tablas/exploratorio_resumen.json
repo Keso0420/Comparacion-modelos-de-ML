@@ -1,0 +1,87 @@
+{
+  "umbral_lluvia_mm": 2.0,
+  "n_espectros_validos": 5544,
+  "n_espectros_total": 5799,
+  "n_espectros_invalidos": 255,
+  "dias_campana": 160,
+  "dias_humedos": 40,
+  "precip_dia_muestreo_mm": {
+    "2023-06-21": 9.412999999999998,
+    "2023-10-14": 10.532,
+    "2023-10-20": 3.2279999999999998,
+    "2023-10-24": 10.97
+  },
+  "R01_invalidos_por_test": {
+    "validity_test1_flume_working": 166,
+    "validity_test2_flume_mvx_working": 0,
+    "validity_test3_range_mvx_reflectance_600": 146
+  },
+  "R02_z_nivel_600_dia_evento": {
+    "2023-06-21": 0.28033247028870945,
+    "2023-10-14": -0.49663303445732454,
+    "2023-10-20": -0.5060141057855924,
+    "2023-10-24": -0.4305812449455741
+  },
+  "R03_excluidas_sin_pares": [
+    "tss",
+    "toc",
+    "ntot"
+  ],
+  "R03": {
+    "mediana_abs_rho_organicos": 0.27493739386642907,
+    "mediana_abs_rho_org_vs_conv": 0.30081201294399884,
+    "frac_pares_organicos_rho_gt_0.5": 0.23157894736842105,
+    "n_muestras_org_con_convencional": 83
+  },
+  "R04": {
+    "mediana_corr_entre_perfiles_organicos_abs": 0.6949696553924323,
+    "frac_bandas_signif_organicos": 0.7565,
+    "frac_bandas_signif_convencionales": 0.9788888888888889
+  },
+  "R05": {
+    "n_features": 97,
+    "n_constantes": 23,
+    "constantes": [
+      "NDWI",
+      "UV_C_mean",
+      "UV_C_std",
+      "UV_C_max",
+      "UV_C_min",
+      "UV_C_range",
+      "UV_B_mean",
+      "UV_B_std",
+      "UV_B_max",
+      "UV_B_min",
+      "UV_B_range",
+      "UV_A_std",
+      "UV_A_range",
+      "SWIR1_mean",
+      "SWIR1_std",
+      "SWIR1_max",
+      "SWIR1_min",
+      "SWIR1_range",
+      "SWIR2_mean",
+      "SWIR2_std",
+      "SWIR2_max",
+      "SWIR2_min",
+      "SWIR2_range"
+    ],
+    "n_pares_abs_rho_gt_0.99": 119,
+    "n_features_sin_info_adicional_aprox": 57,
+    "n_espectros_usados": 2500,
+    "mediana_abs_rho": 0.5302824856131977
+  },
+  "R07": {
+    "n_con_ge_8_loq_y_ge_8_detectados": 9,
+    "n_con_cero_loq": 10,
+    "n_con_menos_de_10pct_loq": 12
+  },
+  "R08_invalidos_con_nan": 1,
+  "R08_invalidos_totalmente_nan": 1,
+  "R08": {
+    "acierto_centroide_evento_PC12": 0.5116279069767442,
+    "n_baseline_generador": 5458,
+    "media_PC1_baseline": 3.2810054176512563e-16,
+    "media_PC1_muestras": 2.1293057799892345
+  }
+}

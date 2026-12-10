@@ -1,0 +1,25 @@
+{
+ "A": {
+  "n_espectros_con_todos_los_sensores": 3586,
+  "r2_reflectancia_media_desde_sensores_GroupKFold_semanas": 0.5220981240941578,
+  "rho_pred_vs_real": 0.7501633971404911
+ },
+ "B": {
+  "n_organicos": 17,
+  "auc_medio_espectro": 0.6216727781882352,
+  "auc_medio_sensores": 0.6284512505976692,
+  "auc_medio_espectro+sensores": 0.61573417281144,
+  "n_sensores_ge_espectro": 8,
+  "n_combinado_gt_sensores": 8,
+  "rho_dentro_evento_medio": 0.2655574569591306,
+  "rho_parcial_sensores_medio": -0.1203908086906208,
+  "n_rho_dentro_evento_p_lt_005": 12,
+  "n_rho_parcial_p_lt_005": 2,
+  "n_rho_dentro_evento_pos_signif": 10,
+  "n_rho_parcial_pos_signif": 0
+ },
+ "sensores_excluidos_sin_datos_validos": [
+  "ec_ms_cm (hall_e53_ec.csv, columna data_valid)",
+  "nh4_v (flume_isemax_nh4.csv)"
+ ]
+}

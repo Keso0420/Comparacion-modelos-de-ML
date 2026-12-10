@@ -1,0 +1,11 @@
+variable,otra,rho,n_pares
+doc,caffeine,0.8690942881968599,83
+doc,acesulfame,0.7323373071181326,83
+doc,cyclamate,0.6978909209400526,83
+doc,hydrochlorthiazide,0.5404318969056798,83
+doc,citalopram,0.5337530515385916,83
+turbidity,6ppd-quinone,-0.6659297700863217,66
+turbidity,po4,0.5870512405449709,63
+turbidity,candesartan,0.5477311422232819,66
+turbidity,citalopram,0.53621557959067,66
+turbidity,13-diphenylguanidine,-0.5149794387021026,66

@@ -1,0 +1,17 @@
+control,features,modelo,AUC / exactitud
+C1a_baseline_todo_el_resto (como el generado,raw_only,logistica,0.959
+C1a_baseline_todo_el_resto (como el generado,raw_only,xgboost,0.937
+C1a_baseline_todo_el_resto (como el generado,spectral_only,logistica,0.978
+C1a_baseline_todo_el_resto (como el generado,spectral_only,xgboost,0.986
+C1b_baseline_solo_mismos_dias,raw_only,logistica,0.893
+C1b_baseline_solo_mismos_dias,raw_only,xgboost,0.855
+C1b_baseline_solo_mismos_dias,spectral_only,logistica,0.897
+C1b_baseline_solo_mismos_dias,spectral_only,xgboost,0.926
+C1c_baseline_solo_otros_dias,raw_only,logistica,0.961
+C1c_baseline_solo_otros_dias,raw_only,xgboost,0.939
+C1c_baseline_solo_otros_dias,spectral_only,logistica,0.983
+C1c_baseline_solo_otros_dias,spectral_only,xgboost,0.983
+C3_prediccion_del_evento,raw_only,logistica,0.977
+C3_prediccion_del_evento,raw_only,xgboost,0.802
+C3_prediccion_del_evento,spectral_only,logistica,1.0
+C3_prediccion_del_evento,spectral_only,xgboost,0.953

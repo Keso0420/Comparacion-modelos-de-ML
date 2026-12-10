@@ -1,0 +1,7 @@
+contaminante,muestras_tesis,rango_tesis,carpeta_repo,cuantificables_repo,alta_mas_baja_repo,rango_repo,muestras_coincide_con,rango_coincide
+4-&5-Methylbenzotriazole,44,412-10260,Methylbenzotriazole,86,44,412-10260,alta+baja,si
+6PPD-quinone,54,12-96,Quinone,61,29,17-96,ninguna,no
+13-Diphenylguanidine,44,194-4660,Diphenylguanidine,86,44,194-4660,alta+baja,si
+24-D,82,38-1154,(sin carpeta),,,,sin_repo,sin_repo
+Acesulfame,44,5859-152831,Acesulfame,86,44,5859-152831,alta+baja,si
+Benzotriazole,44,482-6950,Benzotriazole,86,44,482-6950,alta+baja,si

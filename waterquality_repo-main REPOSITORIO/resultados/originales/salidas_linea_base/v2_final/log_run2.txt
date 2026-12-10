@@ -1,0 +1,38 @@
+SpectralTransformer(
+  (embedding): Linear(in_features=200, out_features=64, bias=True)
+  (pos_encoder): PositionalEncoding(
+    (dropout): Dropout(p=0.1, inplace=False)
+  )
+  (transformer_encoder): TransformerEncoder(
+    (layers): ModuleList(
+      (0-2): 3 x TransformerEncoderLayer(
+        (self_attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=64, out_features=64, bias=True)
+        )
+        (linear1): Linear(in_features=64, out_features=2048, bias=True)
+        (dropout): Dropout(p=0.1, inplace=False)
+        (linear2): Linear(in_features=2048, out_features=64, bias=True)
+        (norm1): LayerNorm((64,), eps=1e-05, elementwise_affine=True, bias=True)
+        (norm2): LayerNorm((64,), eps=1e-05, elementwise_affine=True, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+      )
+    )
+  )
+  (regressor): Linear(in_features=64, out_features=1, bias=True)
+)
+Epoch 20/200, Loss Promedio: 486.1004
+Epoch 40/200, Loss Promedio: 317.0059
+Epoch 60/200, Loss Promedio: 300.7879
+Epoch 80/200, Loss Promedio: 241.2200
+Epoch 100/200, Loss Promedio: 224.0505
+Epoch 120/200, Loss Promedio: 221.0988
+Epoch 140/200, Loss Promedio: 229.7041
+Epoch 160/200, Loss Promedio: 247.1360
+Epoch 180/200, Loss Promedio: 203.8555
+Epoch 200/200, Loss Promedio: 193.5119
+
+MSE en conjunto de prueba: 117.8947
+
+F1-Score: 0.9389
+AUC: 1.0000

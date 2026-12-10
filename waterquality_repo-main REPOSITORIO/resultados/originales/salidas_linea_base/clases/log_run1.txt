@@ -1,0 +1,41 @@
+
+--- Balance de clases (conventional) ---
+
+        contaminante  total_detectables  ...  baja_pct  alta_pct
+0  lab_turbidity_ntu                508  ...      50.6      49.4
+1       lab_tss_mg_l                 47  ...      51.1      48.9
+2       lab_doc_mg_l                526  ...      50.0      50.0
+3       lab_toc_mg_l                 45  ...      53.3      46.7
+4      lab_nsol_mg_l                526  ...      50.4      49.6
+5      lab_ntot_mg_l                 45  ...      51.1      48.9
+6       lab_nh4_mg_l                525  ...      50.1      49.9
+7       lab_po4_mg_l                525  ...      50.1      49.9
+8       lab_so4_mg_l                526  ...      50.2      49.8
+
+[9 rows x 6 columns]
+
+--- Balance de clases (organic chemicals) ---
+
+                         contaminante  total_detectables  ...  baja_pct  alta_pct
+0                 lab_acesulfame_ng_l                 86  ...      50.0      50.0
+1                   lab_caffeine_ng_l                 86  ...      50.0      50.0
+2                  lab_cyclamate_ng_l                 86  ...      50.0      50.0
+3                lab_candesartan_ng_l                 86  ...      50.0      50.0
+4                 lab_citalopram_ng_l                 64  ...      50.0      50.0
+5                 lab_diclofenac_ng_l                 86  ...      51.2      48.8
+6         lab_hydrochlorthiazide_ng_l                 86  ...      50.0      50.0
+7                  lab_triclosan_ng_l                 24  ...      50.0      50.0
+8       lab_13-diphenylguanidine_ng_l                 86  ...      50.0      50.0
+9               lab_6ppd-quinone_ng_l                 61  ...      52.5      47.5
+10                      lab_hmmm_ng_l                 85  ...      50.6      49.4
+11                      lab_24-d_ng_l                 10  ...      50.0      50.0
+12               lab_carbendazim_ng_l                 24  ...      50.0      50.0
+13                    lab_diuron_ng_l                 78  ...      50.0      50.0
+14                      lab_mcpa_ng_l                 17  ...      52.9      47.1
+15                  lab_mecoprop_ng_l                 75  ...      52.0      48.0
+16                       lab_oit_ng_l                 54  ...      50.0      50.0
+17  lab_4-&5-methylbenzotriazole_ng_l                 86  ...      50.0      50.0
+18             lab_benzotriazole_ng_l                 86  ...      50.0      50.0
+19                      lab_deet_ng_l                 86  ...      51.2      48.8
+
+[20 rows x 6 columns]

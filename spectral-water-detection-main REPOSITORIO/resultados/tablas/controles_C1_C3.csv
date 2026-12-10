@@ -1,0 +1,29 @@
+control,features,modelo,metrica,valor,n_real,n_baseline,esquema
+C1a_baseline_todo_el_resto (como el generador),raw_only,logistica,auc_pooled,0.9591607843137254,85,1500,StratifiedKFold5
+C1a_baseline_todo_el_resto (como el generador),raw_only,logistica,bal_acc_pooled,0.9310196078431372,85,1500,StratifiedKFold5
+C1a_baseline_todo_el_resto (como el generador),raw_only,xgboost,auc_pooled,0.9367254901960783,85,1500,StratifiedKFold5
+C1a_baseline_todo_el_resto (como el generador),raw_only,xgboost,bal_acc_pooled,0.8167254901960784,85,1500,StratifiedKFold5
+C1a_baseline_todo_el_resto (como el generador),spectral_only,logistica,auc_pooled,0.9781725490196078,85,1500,StratifiedKFold5
+C1a_baseline_todo_el_resto (como el generador),spectral_only,logistica,bal_acc_pooled,0.9352549019607843,85,1500,StratifiedKFold5
+C1a_baseline_todo_el_resto (como el generador),spectral_only,xgboost,auc_pooled,0.9857254901960784,85,1500,StratifiedKFold5
+C1a_baseline_todo_el_resto (como el generador),spectral_only,xgboost,bal_acc_pooled,0.9370588235294117,85,1500,StratifiedKFold5
+C1b_baseline_solo_mismos_dias,raw_only,logistica,auc_pooled,0.8928518242740134,85,158,StratifiedKFold5
+C1b_baseline_solo_mismos_dias,raw_only,logistica,bal_acc_pooled,0.8018987341772152,85,158,StratifiedKFold5
+C1b_baseline_solo_mismos_dias,raw_only,xgboost,auc_pooled,0.855174981384959,85,158,StratifiedKFold5
+C1b_baseline_solo_mismos_dias,raw_only,xgboost,bal_acc_pooled,0.787416232315711,85,158,StratifiedKFold5
+C1b_baseline_solo_mismos_dias,spectral_only,logistica,auc_pooled,0.8971705137751304,85,158,StratifiedKFold5
+C1b_baseline_solo_mismos_dias,spectral_only,logistica,bal_acc_pooled,0.8240506329113924,85,158,StratifiedKFold5
+C1b_baseline_solo_mismos_dias,spectral_only,xgboost,auc_pooled,0.9260610573343262,85,158,StratifiedKFold5
+C1b_baseline_solo_mismos_dias,spectral_only,xgboost,bal_acc_pooled,0.8670141474311244,85,158,StratifiedKFold5
+C1c_baseline_solo_otros_dias,raw_only,logistica,auc_pooled,0.9608549019607843,85,1500,StratifiedKFold5
+C1c_baseline_solo_otros_dias,raw_only,logistica,bal_acc_pooled,0.9449019607843137,85,1500,StratifiedKFold5
+C1c_baseline_solo_otros_dias,raw_only,xgboost,auc_pooled,0.9385058823529411,85,1500,StratifiedKFold5
+C1c_baseline_solo_otros_dias,raw_only,xgboost,bal_acc_pooled,0.8240588235294117,85,1500,StratifiedKFold5
+C1c_baseline_solo_otros_dias,spectral_only,logistica,auc_pooled,0.9827137254901961,85,1500,StratifiedKFold5
+C1c_baseline_solo_otros_dias,spectral_only,logistica,bal_acc_pooled,0.9422549019607843,85,1500,StratifiedKFold5
+C1c_baseline_solo_otros_dias,spectral_only,xgboost,auc_pooled,0.9829019607843137,85,1500,StratifiedKFold5
+C1c_baseline_solo_otros_dias,spectral_only,xgboost,bal_acc_pooled,0.9449411764705882,85,1500,StratifiedKFold5
+C3_prediccion_del_evento,raw_only,logistica,accuracy,0.9767441860465116,86,0,"StratifiedKFold5 (azar=0.25, mayoritaria=0.30)"
+C3_prediccion_del_evento,raw_only,xgboost,accuracy,0.8023255813953488,86,0,"StratifiedKFold5 (azar=0.25, mayoritaria=0.30)"
+C3_prediccion_del_evento,spectral_only,logistica,accuracy,1.0,86,0,"StratifiedKFold5 (azar=0.25, mayoritaria=0.30)"
+C3_prediccion_del_evento,spectral_only,xgboost,accuracy,0.9534883720930233,86,0,"StratifiedKFold5 (azar=0.25, mayoritaria=0.30)"

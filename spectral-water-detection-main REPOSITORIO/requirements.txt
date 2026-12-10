@@ -1,0 +1,12 @@
+# FIX P11: versiones acotadas; se reescribe el archivo original (ver referencia_original/requirements.txt).
+# Eliminados: keras (TensorFlow >= 2.16 ya incluye Keras 3; instalarlo aparte genera conflictos),
+#             imbalanced-learn, plotly, tqdm (no se importan en ningun script del proyecto).
+numpy>=2.0,<3
+pandas>=2.2,<4
+scipy>=1.13,<2
+scikit-learn>=1.5,<2
+xgboost>=2.1,<4
+tensorflow>=2.16,<3      # trae Keras 3; no instalar keras por separado
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+joblib>=1.3

@@ -1,0 +1,3 @@
+algorithm,test_accuracy,test_f1,test_auc,acc_mayoritaria_test,exceso_sobre_mayoritaria,accuracy_gap
+SVM,0.87,0.823,0.613,0.866,0.004,10.554
+XGBOOST,0.785,0.777,0.697,0.866,-0.082,21.433

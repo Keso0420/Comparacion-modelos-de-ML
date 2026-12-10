@@ -1,0 +1,3 @@
+run1 rc=0 segundos=451.215480906
+run2 rc=0 segundos=334.678819105
+run3 rc=0 segundos=336.673981704

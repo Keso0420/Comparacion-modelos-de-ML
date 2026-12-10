@@ -1,0 +1,11 @@
+# Entorno y artefactos regenerables
+.venv/
+__pycache__/
+*.pyc
+resultados/logs/
+resultados/metricas/
+resultados/figuras/
+resultados/tablas/
+# Ejecución de la línea base: se versiona run_baseline.sh y resultados/baseline/*.csv;
+# las carpetas baseline/<script>/ (copias, symlinks y logs) se regeneran con ./run_all.sh --baseline
+baseline/*/

@@ -1,0 +1,5 @@
+figura_a,figura_b,variable_a,variable_b,dist_media_px,dist_max_px,tipo,solo_curva_alto
+Figura E.3,Figura E.9,benzotriazole,hydrochlorthiazide,0.0,0.0,identicas,False
+Figura E.5,Figura E.6,6ppd-quinone,acesulfame,0.0,0.0,identicas,False
+Figura E.5,Figura E.10,6ppd-quinone,diclofenac,2.09,6.5,casi_identicas,True
+Figura E.6,Figura E.10,acesulfame,diclofenac,2.09,6.5,casi_identicas,True

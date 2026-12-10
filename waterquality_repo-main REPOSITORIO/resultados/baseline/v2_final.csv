@@ -1,0 +1,10 @@
+run,task,target,metric,value,script
+1,turbidez,turbimax_turbidity_fnu,f1,0.9239,v2_final
+1,turbidez,turbimax_turbidity_fnu,auc,1.0,v2_final
+1,turbidez,turbimax_turbidity_fnu,mse,170.9857,v2_final
+2,turbidez,turbimax_turbidity_fnu,f1,0.9389,v2_final
+2,turbidez,turbimax_turbidity_fnu,auc,1.0,v2_final
+2,turbidez,turbimax_turbidity_fnu,mse,117.8947,v2_final
+3,turbidez,turbimax_turbidity_fnu,f1,0.9239,v2_final
+3,turbidez,turbimax_turbidity_fnu,auc,1.0,v2_final
+3,turbidez,turbimax_turbidity_fnu,mse,112.3365,v2_final
